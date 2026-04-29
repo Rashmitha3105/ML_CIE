@@ -1,0 +1,518 @@
+What learning type uses both labelled and unlabelled data?
+
+*
+1/1
+Reinforcement
+Supervised
+Unsupervised
+None of the above
+ Applying a model to predict student pass/fail outcomes is an example of _______.  
+*
+0/1
+Semi supervised learning
+Regression
+Clustering
+None of the above
+ When a model memorizes training data and fails on new data, it results in _______.  
+*
+1/1
+Bias
+Variance
+Overfitting
+Underfitting
+Scaling input data to a standard range before training is _______.
+
+*
+1/1
+Data Preprocessing
+Data Cleaning
+Data Normalization
+Processed data is called as ____________
+
+
+
+*
+1/1
+Database
+labelled data
+Information
+Qualitative data
+Artificial Intelligence is a subbranch of Deep Learning
+*
+1/1
+True
+False
+Cleaning and transforming raw data before training is called ________________
+
+*
+0/1
+Data Collection
+Data Preprocessing
+Data Transformation
+Data Normalization
+Median is not a measure of central tendency
+*
+0/1
+False
+True
+Age of a person is _________ type of data.
+
+*
+0/1
+Integer
+Continuous
+Discrete
+All of the above
+  Grouping similar customers based on purchasing behavior without labels is _______.  
+*
+0/1
+Classification
+Regression
+Clustering
+
+
+Main limitation of Find-S is:  
+*
+1/1
+Ignores negative examples
+Requires GPU
+Too complex
+Needs large memory
+  If attribute values differ in positive examples, Find-S will:  
+*
+0/1
+Delete attribute
+Keep same value
+Ignore attribute
+Replace with '?'
+  Find-S cannot handle:  
+*
+1/1
+Noisy data
+Small datasets
+Binary attributes
+CSV files
+  In k-NN, classification is based on:  
+*
+0/1
+Euclidean distance
+Probability
+Majority voting
+Weights assignment
+  Training data in Find-S is usually stored in:  
+*
+1/1
+.exe
+.txt
+.csv
+.html
+  k-NN is an example of:  
+*
+0/1
+Lazy learning
+Eager learning
+Reinforcement learning
+Deep Learning
+  Hypothesis space means:  
+*
+1/1
+CSV file
+Dataset size
+Algorithm steps
+Set of all possible hypotheses
+  Similarity-based learning is also known as:  
+*
+0/1
+Supervised clustering
+Instance-based learning
+Model-based learning
+Rule-based learning
+  What is required before applying k-NN?  
+*
+0/1
+None of the above
+Distance calculation
+Feature removal
+  Find-S works only with which type of examples?  
+*
+1/1
+Negative examples
+Random examples
+Both positive and negative
+Only positive examples
+
+
+
+
+ If k = 1, classification depends on:  
+*
+1/1
+Majority of dataset
+Random choice
+Single nearest neighbour
+All neighbours
+  What does ‘k’ represent in KNN?  
+*
+0/1
+Number of features
+Number of nearest neighbours
+Number of iterations
+Number of classes
+  k-Nearest Neighbour (KNN) is what type of algorithm?  
+*
+0/1
+Semi-supervised learning
+Unsupervised learning
+Reinforcement learning
+Supervised learning
+  Time complexity of KNN during prediction is high because:  
+*
+1/1
+It retrains every time
+It compares with all training points
+It uses deep learning
+It reduces dataset
+  KNN can be used for:  
+*
+1/1
+Only regression
+Only classification
+Only clustering
+Both classification and regression
+  Distance used in this 1D problem is:  
+*
+0/1
+Euclidean distance
+Cosine similarity
+Hamming distance
+Manhattan distance
+  Large value of k may lead to:  
+*
+0/1
+Exact classification
+No effect
+Overfitting
+Underfitting
+  KNN is called a lazy learner because:  
+*
+1/1
+It does not store data
+It removes noise
+It delays computation until prediction
+It trains very fast
+  If all nearest neighbours belong to Class2, predicted class will be:  
+*
+1/1
+None
+Class2
+Both
+Class1
+  Small value of k (like 1) may lead to:  
+*
+0/1
+High bias
+Underfitting
+No classification
+Overfitting
+
+
+
+
+ Locally Weighted Regression is:  
+*
+0/1
+Reinforcement learning method
+Clustering algorithm
+Non-parametric algorithm
+Parametric algorithm
+  Points closer to query point get:  
+*
+0/1
+Lower weight
+Same weight
+Zero weight
+Higher weight
+  LWR is mainly used for:  
+*
+1/1
+Dimensionality reduction
+Regression
+Classification
+Clustering
+Kernel function in LWR is used to:
+
+*
+1/1
+Increase dataset
+Reduce features
+Assign weights
+Normalize data
+  Common kernel used in LWR is:  
+*
+0/1
+Polynomial kernel
+Linear kernel
+Sigmoid kernel
+Gaussian kernel
+  If τ is very small, model becomes:  
+*
+0/1
+Constant
+Underfitted
+Smooth
+Overfitted
+  LWR requires solving regression for:  
+*
+1/1
+Each query point
+Only test data
+Entire dataset once
+Only training data
+In LWR, weight matrix is:
+
+*
+1/1
+Random matrix
+Diagonal matrix
+Sparse matrix
+Identity matrix
+  Graph of LWR compared to linear regression is:  
+*
+1/1
+Random line
+Smooth curve following data
+Straight line
+Step function
+  LWR is best suited for:  
+*
+1/1
+Large high-dimensional data
+Small datasets with patterns
+Only text data
+Only images
+
+
+
+
+Common loss function used is:  
+*
+0/1
+Cross entropy
+Mean Squared Error
+Hinge loss
+Log loss
+  Polynomial Regression equation includes:  
+*
+1/1
+Only x
+Powers of x
+Only constants
+Only logs
+Polynomial Regression curve looks like:
+
+*
+1/1
+Straight line
+Curved line
+Step function
+Random noise
+  Linear Regression equation is of form:  
+*
+1/1
+y = mx + c
+y = x²
+y = log(x)
+y = sin(x)
+   Linear Regression assumes relationship is:  
+*
+1/1
+Linear
+Random
+Exponential
+Discrete
+  Polynomial Regression can model:  
+*
+1/1
+Only straight lines
+Non-linear relationships
+Only binary data
+Only categorical data
+  Linear Regression is used for:  
+*
+1/1
+Classification
+Regression
+Clustering
+Association
+  Boston Housing Dataset is used to predict:  
+*
+1/1
+Car mileage
+House prices
+Population
+Weather
+  If polynomial degree = 1, it becomes:  
+*
+1/1
+Logistic Regression
+Linear Regression
+KNN
+SVM
+Auto MPG Dataset is used to predict:
+
+*
+1/1
+House rent
+Engine power
+Fuel efficiency
+Speed
+
+
+
+
+Breast Cancer dataset is used for:  
+*
+1/1
+Regression
+Image processing
+Classification
+Clustering
+  Common criterion used for splitting in Decision Tree is:  
+*
+1/1
+Euclidean distance
+Entropy
+Cosine similarity
+Manhattan distance
+  Entropy measures:  
+*
+1/1
+Distance
+Disorder or impurity
+Accuracy
+Size
+  Decision Tree can handle:  
+*
+1/1
+Only numerical data
+Only categorical data
+Both numerical and categorical data
+Only text data
+  The top node of a decision tree is called:  
+*
+1/1
+Leaf node
+Root node
+Child node
+Decision boundary
+  Information Gain is used to:  
+*
+1/1
+Reduce dataset size
+Select best feature for split
+Normalize data
+Remove noise
+Decision Tree structure consists of:
+
+*
+1/1
+Nodes and edges
+Layers and neurons
+Tables and rows
+Clusters
+  Final nodes of the tree are called:  
+*
+1/1
+Root nodes
+Leaf nodes
+Parent nodes
+Hidden nodes
+Decision Tree is mainly used for:
+
+*
+1/1
+Regression only
+Classification and regression
+Clustering
+Dimensionality reduction
+  A decision tree splits data based on:  
+*
+1/1
+Random selection
+Feature values
+Dataset size
+Labels only
+
+
+
+
+ K-means clustering is based on:
+*
+1/1
+Decision trees
+Distance calculation
+Neural networks
+Probability rules
+  K-means is a:
+*
+1/1
+Supervised algorithm
+Unsupervised algorithm
+Reinforcement algorithm
+Classification algorithm
+  What does “k” represent in k-means?
+*
+1/1
+Number of features
+Number of clusters
+Number of samples
+Number of iterations
+  What is a centroid?
+*
+1/1
+Random point
+Mean of cluster points
+Outlier
+Boundary point
+  Which distance is commonly used in k-means?
+*
+1/1
+Manhattan
+Euclidean
+Hamming
+Cosine
+  Wisconsin Breast Cancer dataset is used for:
+*
+1/1
+Image processing
+Clustering/classification
+Natural language processing
+Audio processing
+  What is the main objective of k-means clustering?
+*
+1/1
+Minimize the sum of squared distances within clusters
+Maximize the distance between all points
+Reduce number of features
+Increase number of clusters
+  K-means algorithm stops when:
+*
+1/1
+Accuracy is maximum
+Centroids do not change
+Data is normalized
+Iterations reach 1
+  Visualization of clustering is usually done using:
+*
+1/1
+Histogram
+Scatter plot
+Pie chart
+Bar graph
+  K-means is sensitive to:
+*
+1/1
+Data size
+Initial centroid selection
+File format
+Programming language
